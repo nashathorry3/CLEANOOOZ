@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "مستودعي",
+    "slug": "warehouse-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "warehouseapp",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#0f766e"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.warehouse.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "نحتاج الكاميرا لمسح الباركود الخاص بالأصناف."
+      }
+    },
+    "android": {
+      "package": "com.warehouse.app",
+      "permissions": ["CAMERA"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "نحتاج الكاميرا لمسح الباركود الخاص بالأصناف."
+        }
+      ]
+    ],
+    "extra": {
+      "supportsRTL": true
+    }
+  }
+}
